@@ -1,0 +1,6 @@
+{
+	"dependencies": {
+		"big-integer": "^1.6.52",
+		"crypto-js": "^4.2.0"
+	}
+}
